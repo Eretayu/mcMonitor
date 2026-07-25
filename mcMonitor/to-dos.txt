@@ -1,0 +1,8 @@
+TO-DOS:
+ 1: learn paramiko/fabtic library and connect to servers automatically.
+    1a: Fabric has been downloaded w/ pip, which can only be used within 
+        Arch when in a virtual enviornment. make venv before using pip.
+ 2: begin recieving from the servers and create objects out of responses.
+ 3: sort objects between known and unknown, then parse known.
+ 4: foward unknown to laptop for human inspection/auto-ssh in for admin account.
+ 5: make project a downloadable linux package and upload to github.
